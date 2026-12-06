@@ -28,12 +28,13 @@ I have a Computer Engineering degree from Azerbaijan Technical University. From 
 
 ### 📌 Featured projects
 
-| Project | What it is | Tech |
-|---|---|---|
-| [Final_Exam](https://github.com/maharrambayramov/Final_Exam) | Full-stack app with add, list and detail pages and a REST API | React, MUI, Node.js, Express, MongoDB |
-| [05.18-website](https://github.com/maharrambayramov/05.18-website) | Online shop with an admin dashboard for managing products | React, React Router, Chakra UI, Axios |
-| [countryapi](https://github.com/maharrambayramov/countryapi) | Country explorer with a detail page for each country (REST Countries API) | React, Ant Design, Axios |
-| [pomofocus-timer](https://github.com/maharrambayramov/pomofocus-timer) | Pomodoro focus timer | JavaScript, SCSS |
+| Project | What it is | Tech | Demo |
+|---|---|---|---|
+| [Final_Exam](https://github.com/maharrambayramov/Final_Exam) | Robotics catalogue with an Express + MongoDB REST API | React, MUI, Node.js, Express, MongoDB | [Live](https://maharrambayramov.github.io/Final_Exam/) |
+| [05.18-website](https://github.com/maharrambayramov/05.18-website) | TechShop: online store + admin dashboard | React, React Router, Chakra UI, yup | [Live](https://maharrambayramov.github.io/05.18-website/) |
+| [countryapi](https://github.com/maharrambayramov/countryapi) | Country explorer with search and detail pages | React, Ant Design, Axios | [Live](https://maharrambayramov.github.io/countryapi/) |
+| [website](https://github.com/maharrambayramov/website) | Business site with a 3D slider and a validated form | React, Swiper, Ant Design | [Live](https://maharrambayramov.github.io/website/) |
+| [pomofocus-timer](https://github.com/maharrambayramov/pomofocus-timer) | Pomodoro focus timer | JavaScript, SCSS | [Live](https://maharrambayramov.github.io/pomofocus-timer/) |
 
 ### 📫 Contact
 
