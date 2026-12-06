@@ -1,6 +1,7 @@
 # Hi, I'm Maharram Bayramov 👋
 
-**Computer Engineer · Front-End Developer · Baku, Azerbaijan**
+**Computer Engineer · Front-End Developer · Baku, Azerbaijan**  
+🌐 Portfolio: [maharrambayramov.github.io](https://maharrambayramov.github.io)
 
 I build responsive web interfaces with **React** and **JavaScript**, and I use **Power BI** to make reports from data.
 I have a Computer Engineering degree from Azerbaijan Technical University. From 2024 to 2026 I was a Platoon Commander leading a team of 13, which gave me strong discipline, ownership and teamwork skills.
